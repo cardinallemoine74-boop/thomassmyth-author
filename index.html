@@ -44,6 +44,8 @@
     transform: scale(1.06); animation: settle 2.4s cubic-bezier(.2,.7,.2,1) forwards;
   }
   @keyframes settle { to { transform: scale(1); } }
+  /* tall screens: shift the crop left so the man at the railing stays in view */
+  @media (max-aspect-ratio: 4/5) { .hero img { object-position: 19% 50%; } }
   .hero::after {
     content: ""; position: absolute; inset: 0;
     background:
@@ -238,7 +240,7 @@
 <footer>
   <p>&copy; Thomas Smyth. All rights reserved.</p>
   <p>This site uses no cookies and no tracking.</p>
-  <p>Photographs: Balcón de Europa by Bráulio Jardim; the coast of Nerja by Alinson Torres. Both via Pexels.</p>
+  <p>Photographs: Balcón de Europa by Bráulio Jardim, with a figure added from a photo by thelazyartist; the coast of Nerja by Alinson Torres. Both via Pexels.</p>
 </footer>
 
 <script>
