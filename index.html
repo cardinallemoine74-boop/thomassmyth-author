@@ -55,13 +55,13 @@
       linear-gradient(0deg, rgba(13,22,32,.96) 0%, rgba(13,22,32,.55) 32%, rgba(13,22,32,0) 62%);
   }
   .hero-text {
-    position: absolute; z-index: 2; left: clamp(1.25rem, 6vw, 5rem); top: clamp(4.4rem, 10vh, 6.5rem);
+    position: absolute; z-index: 2; left: clamp(1.25rem, 6vw, 5rem); top: clamp(4.2rem, 8.5vh, 6rem);
   }
-  .kicker { font-family: var(--sans); font-size: .78rem; letter-spacing: .32em; text-transform: uppercase; color: #1d130d; font-weight: 600; margin: 0 0 .9rem; }
+  .kicker { font-family: var(--sans); font-size: clamp(.72rem, 1.1vw, .92rem); letter-spacing: .26em; text-transform: uppercase; color: #1d130d; font-weight: 600; margin: 0 0 .9rem; }
   /* title: Jost ExtraBold, two lines of equal width, black-to-red bleed */
   .hero h1 {
     font-family: var(--display); font-weight: 800; text-transform: uppercase; margin: 0;
-    font-size: clamp(2.3rem, 6.6vw, 5.4rem); line-height: .98; letter-spacing: .01em;
+    font-size: clamp(2.5rem, 7.6vw, 6.4rem); line-height: .98; letter-spacing: .01em;
     background: linear-gradient(32deg, #1a0408 0%, #8e0f1a 14%, #d61e26 38%, #d61e26 100%);
     -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
     display: inline-block; filter: drop-shadow(0 2px 18px rgba(0,0,0,.18));
@@ -70,7 +70,7 @@
   .hero h1 span { display: block; }
   .hero h1 .l2 { font-size: 1.55em; line-height: .9; margin-top: .06em; }
   .hero .author {
-    position: absolute; z-index: 2; left: clamp(1.25rem, 6vw, 5rem); bottom: clamp(2.5rem, 9vh, 6rem); margin: 0 !important; font-family: var(--sans); font-size: clamp(.85rem, 1.6vw, 1rem); letter-spacing: .38em; text-transform: uppercase; margin: 1.4rem 0 0; opacity: .9; }
+    position: absolute; z-index: 2; left: clamp(1.25rem, 6vw, 5rem); bottom: clamp(2.5rem, 9vh, 6rem); margin: 0 !important; font-family: var(--sans); font-size: clamp(1.1rem, 2.6vw, 1.9rem); font-weight: 500; letter-spacing: .3em; text-transform: uppercase; margin: 1.4rem 0 0; opacity: .95; }
   .scroll-cue {
     position: absolute; z-index: 2; right: clamp(1.25rem, 4vw, 3rem); bottom: 2rem;
     font-family: var(--sans); font-size: .7rem; letter-spacing: .3em; text-transform: uppercase; writing-mode: vertical-rl; opacity: .7; text-decoration: none;
@@ -165,7 +165,7 @@
   <section class="hero" style="padding:0">
     <img src="images/hero.jpg" alt="The arcade of the Balcón de Europa in Nerja at sunrise, looking out over the Mediterranean">
     <div class="hero-text">
-      <p class="kicker">A spy thriller</p>
+      <p class="kicker">A Stephen McGrath spy thriller</p>
       <h1 aria-label="Death in Nerja"><span aria-hidden="true">Death in</span><span class="l2" aria-hidden="true">Nerja</span></h1>
     </div>
     <p class="author">Thomas Smyth</p>
