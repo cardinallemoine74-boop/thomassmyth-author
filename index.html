@@ -95,6 +95,8 @@
   /* Hook */
   .hook { background: var(--ink); text-align: center; border-bottom: 1px solid var(--line); }
   .hook .lead { max-width: 38rem; margin: 0 auto; }
+  .hook .hookline { font-family: var(--display); font-weight: 800; color: #e0252d; font-size: clamp(1.45rem, 3vw, 2.3rem); line-height: 1.3; margin: 0 auto; max-width: 52rem; text-wrap: balance; }
+  .hook .hookline span { display: block; }
 
   /* Buy */
   .buy { background: var(--ink-2); }
@@ -176,8 +178,8 @@
 
   <section class="hook" id="hook">
     <div class="wrap reveal">
-      <!-- TODO: one-line hook -->
-      <p class="lead placeholder">One-line hook goes here: who he is, what he has run from, and what has followed him to the coast.</p>
+      <p class="hookline"><span>Forced out of MI6.</span> <span>Hunted down in the south of Spain.</span></p>
+      <!-- TODO: short blurb under the hook line -->
     </div>
   </section>
 
