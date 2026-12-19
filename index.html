@@ -133,6 +133,9 @@
   .author-sec .label { color: #9a6a2c; }
   .author-sec .label::before { background: #9a6a2c; }
   .author-sec .placeholder { color: #6b6f73; }
+  .author-grid { display: grid; grid-template-columns: 14rem 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
+  .author-photo { width: 100%; height: auto; display: block; border-radius: 2px; box-shadow: 0 10px 30px rgba(13,22,32,.22); }
+  @media (max-width: 640px) { .author-grid { grid-template-columns: 1fr; } .author-photo { width: 11rem; } }
 
   /* Sign-up */
   .signup { text-align: center; border-top: 1px solid var(--line); }
@@ -229,9 +232,14 @@
     <div class="wrap reveal">
       <p class="label">The author</p>
       <h2>Thomas Smyth</h2>
+      <div class="author-grid">
+      <img class="author-photo" src="images/author.jpg" width="480" height="600" alt="Thomas Smyth in sunglasses and a blue scarf on a beach on the Costa del Sol" loading="lazy">
+      <div class="author-text">
       <p>Thomas Smyth grew up in Belfast, Northern Ireland, lived in Spain for several years, and has taught writing at universities in the United States and Germany. He returns to Nerja often and, while there, can be found most mornings at Kronox on the Balcón de Europa, having a café con leche and watching people stroll by.</p>
       <p>He has never worked for the British government.</p>
       <p><em>Death in Nerja</em> is the first in a planned series of Stephen McGrath spy thrillers set on the Costa del Sol.</p>
+      </div>
+      </div>
     </div>
   </section>
 
