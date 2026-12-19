@@ -6,6 +6,7 @@
 <title>Death in Nerja | Thomas Smyth</title>
 <meta name="description" content="Death in Nerja: a spy thriller set on Spain's Costa del Sol, by Thomas Smyth.">
 <style>
+  @font-face { font-family: "Anton"; src: url("fonts/anton.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
   @font-face { font-family: "Jost"; src: url("fonts/jost-800.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: swap; }
   :root {
     --ink: #0d1620;
@@ -69,8 +70,10 @@
   @media (max-aspect-ratio: 4/5) { .hero h1 { font-size: 14vw; } }
   .hero h1 span { display: block; }
   .hero h1 .l2 { font-size: 1.55em; line-height: .9; margin-top: .06em; }
-  .hero .author {
-    position: absolute; z-index: 2; left: clamp(1.25rem, 6vw, 5rem); bottom: clamp(2.5rem, 9vh, 6rem); margin: 0 !important; font-family: var(--sans); font-size: clamp(1.1rem, 2.6vw, 1.9rem); font-weight: 500; letter-spacing: .3em; text-transform: uppercase; margin: 1.4rem 0 0; opacity: .95; }
+  .hero .author { position: absolute; z-index: 2; left: clamp(1.25rem, 6vw, 5rem); bottom: clamp(2.5rem, 9vh, 6rem); margin: 0; color: #e1dcd2; font-family: "Anton", "Impact", sans-serif; text-transform: uppercase; }
+  .hero .author p { margin: 0; }
+  .hero .author .series { font-size: clamp(.8rem, 1.5vw, 1.15rem); letter-spacing: .2em; margin-bottom: .45em; opacity: .92; }
+  .hero .author .name { font-size: clamp(2rem, 5.2vw, 4rem); letter-spacing: .14em; line-height: 1; }
   .scroll-cue {
     position: absolute; z-index: 2; right: clamp(1.25rem, 4vw, 3rem); bottom: 2rem;
     font-family: var(--sans); font-size: .7rem; letter-spacing: .3em; text-transform: uppercase; writing-mode: vertical-rl; opacity: .7; text-decoration: none;
@@ -165,10 +168,9 @@
   <section class="hero" style="padding:0">
     <img src="images/hero.jpg" alt="The arcade of the Balcón de Europa in Nerja at sunrise, looking out over the Mediterranean">
     <div class="hero-text">
-      <p class="kicker">A Stephen McGrath spy thriller</p>
       <h1 aria-label="Death in Nerja"><span aria-hidden="true">Death in</span><span class="l2" aria-hidden="true">Nerja</span></h1>
     </div>
-    <p class="author">Thomas Smyth</p>
+    <div class="author"><p class="series">A Stephen McGrath Spy Thriller</p><p class="name">Thomas Smyth</p></div>
     <a class="scroll-cue" href="#hook">Scroll</a>
   </section>
 
